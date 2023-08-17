@@ -1,0 +1,6 @@
+# Software Architecture, Security, and Testing - CSCI 360 - 01  - Fall 2022
+
+Please create an entry in the form of LastName, FirstName: GitHub. Then create a hyperlink to your personal GitHub account. Be sure to keep the list in alphabetical order by last name. Repeat for team - see below.
+
+
+## Student
