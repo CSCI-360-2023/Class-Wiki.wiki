@@ -6,4 +6,5 @@ Please create an entry in the form of LastName, FirstName: GitHub. Then create a
 ## Student
 
 Example: Hardie, Leah: https://github.com/ProfHardie 
-\nPreston, Maddy: https://github.com/MadsPrestonBC
+
+Preston, Maddy: https://github.com/MadsPrestonBC
