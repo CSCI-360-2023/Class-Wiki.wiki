@@ -8,3 +8,6 @@ Please create an entry in the form of LastName, FirstName: GitHub. Then create a
 Example: Hardie, Leah: https://github.com/ProfHardie 
 
 Preston, Maddy: https://github.com/MadsPrestonBC
+
+Keifer, Joshua:
+https://github.com/KilyKilyPower
