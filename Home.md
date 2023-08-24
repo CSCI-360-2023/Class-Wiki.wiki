@@ -9,7 +9,8 @@ Example: Hardie, Leah: https://github.com/ProfHardie
 
 Preston, Maddy: https://github.com/MadsPrestonBC
 
-Keifer, Joshua:
-https://github.com/KilyKilyPower
+Keifer, Joshua: https://github.com/KilyKilyPower
 
 Ruvo, Anthony: https://github.com/AnthonyRuvo
+
+Uys, Joshua: https://github.com/joshuauys
