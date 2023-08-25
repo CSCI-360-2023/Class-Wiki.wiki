@@ -13,12 +13,16 @@ Husted, Adam: https://github.com/adamhusted
 
 Keifer, Joshua: https://github.com/KilyKilyPower
 
+Miranda, Caleb: https://github.com/TsarProgrammerII
+
 Preston, Maddy: https://github.com/MadsPrestonBC
 
 Ruvo, Anthony: https://github.com/AnthonyRuvo
 
+Thomas, Siah: https://github.com/silath122
+
 Uys, Joshua: https://github.com/joshuauys
 
-Thomas, Siah: https://github.com/silath122
+
 
 
