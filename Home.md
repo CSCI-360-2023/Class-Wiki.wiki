@@ -17,6 +17,8 @@ Miranda, Caleb: https://github.com/TsarProgrammerII
 
 Preston, Maddy: https://github.com/MadsPrestonBC
 
+Puwalowski, Sierra: https://github.com/CiCi12021
+
 Ruvo, Anthony: https://github.com/AnthonyRuvo
 
 Thomas, Siah: https://github.com/silath122
