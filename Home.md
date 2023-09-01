@@ -25,6 +25,8 @@ Thomas, Siah: https://github.com/silath122
 
 Uys, Joshua: https://github.com/joshuauys
 
+Charney, Max: https://github.com/charneymw
+
 
 
 
