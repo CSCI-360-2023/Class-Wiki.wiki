@@ -9,6 +9,8 @@ Example: Hardie, Leah: https://github.com/ProfHardie
 
 Georgeto, Leonardo: https://github.com/LeoGeorgeto
 
+Dunavant, Dobson: https://github.com/jdobsond
+
 Husted, Adam: https://github.com/adamhusted
 
 Keifer, Joshua: https://github.com/KilyKilyPower
