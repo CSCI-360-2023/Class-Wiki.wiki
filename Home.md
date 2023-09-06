@@ -7,6 +7,8 @@ Please create an entry in the form of LastName, FirstName: GitHub. Then create a
 
 Example: Hardie, Leah: https://github.com/ProfHardie 
 
+Abdalla, Hayam : https://github.com/Hayamabdalla
+
 Georgeto, Leonardo: https://github.com/LeoGeorgeto
 
 Dunavant, Dobson: https://github.com/jdobsond
@@ -30,7 +32,8 @@ Uys, Joshua: https://github.com/joshuauys
 Charney, Max: https://github.com/charneymw
 
 Luecken, Evan https://github.com/lueckenea
-Abdalla, Hayam : https://github.com/Hayamabdalla
+
+
 
 
 
