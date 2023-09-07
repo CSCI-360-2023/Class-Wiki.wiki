@@ -7,6 +7,8 @@ Please create an entry in the form of LastName, FirstName: GitHub. Then create a
 
 Abdalla, Hayam : https://github.com/Hayamabdalla
 
+Charney, Max: https://github.com/charneymw
+
 Georgeto, Leonardo: https://github.com/LeoGeorgeto
 
 Dunavant, Dobson: https://github.com/jdobsond
@@ -26,8 +28,6 @@ Ruvo, Anthony: https://github.com/AnthonyRuvo
 Thomas, Siah: https://github.com/silath122
 
 Uys, Joshua: https://github.com/joshuauys
-
-Charney, Max: https://github.com/charneymw
 
 Luecken, Evan https://github.com/lueckenea
 
